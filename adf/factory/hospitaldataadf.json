@@ -1,0 +1,9 @@
+{
+	"name": "hospitaldataadf",
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d76cd398-106b-4653-acb4-915a43c728cd",
+		"tenantId": "ce7d2da4-d511-4d83-8fc2-c7bba8d9291d"
+	}
+}

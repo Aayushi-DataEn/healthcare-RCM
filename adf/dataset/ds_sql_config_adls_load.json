@@ -1,0 +1,26 @@
+{
+	"name": "ds_sql_config_adls_load",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_azuresql_hospital",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "schema_name",
+				"type": "varchar"
+			},
+			{
+				"name": "table_name",
+				"type": "varchar"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "config_adls_load"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
